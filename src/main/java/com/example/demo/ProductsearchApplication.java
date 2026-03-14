@@ -8,6 +8,7 @@ public class ProductsearchApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(ProductsearchApplication.class, args);
+		System.out.println("Project is Running..!!");
 	}
 
 }
